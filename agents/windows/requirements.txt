@@ -1,0 +1,4 @@
+# Windows Agent Requirements
+psutil==5.9.6
+requests==2.31.0
+pywin32==306

@@ -1,0 +1,11 @@
+# ML Models - Trained models will be saved here
+# This directory stores serialized machine learning models
+
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Keep this directory in git
+!.gitkeep
